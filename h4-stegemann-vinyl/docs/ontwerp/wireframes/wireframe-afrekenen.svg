@@ -51,7 +51,7 @@
 <circle cx="840" cy="321" r="4" fill="#222"/>
 <text x="858" y="326" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Verzenden binnen Nederland: € 6,95</text>
 <circle cx="840" cy="351" r="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
-<text x="858" y="356" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Afhalen in de winkel: gratis</text>
+<text x="858" y="356" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Afhalen in de winkel</text>
 <line x1="832" y1="376" x2="1228" y2="376" stroke="#888" stroke-width="1"/>
 <text x="832" y="404" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Totaal (incl. € 10,14 btw)</text>
 <text x="1228" y="404" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="end">€ 58,44</text>
