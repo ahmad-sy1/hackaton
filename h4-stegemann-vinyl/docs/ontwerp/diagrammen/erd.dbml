@@ -1,0 +1,172 @@
+// ERD Stegemann Vinyl — gegevenslaag (logisch model). Render op dbdiagram.io.
+// WordPress, WooCommerce en bbPress leveren de fysieke tabellen. Per tabel staat in de
+// note waar de gegevens in WordPress terechtkomen. Er worden geen eigen tabellen gebouwd.
+Project stegemann_vinyl {
+  database_type: 'MySQL'
+  Note: 'MariaDB 11 onder WordPress + WooCommerce (HPOS) + bbPress'
+}
+
+Enum user_role {
+  administrator    [note: 'Beheerder (ontwikkelaar/hosting)']
+  shop_manager     [note: 'Familie Stegemann: producten en bestellingen']
+  customer         [note: 'Klant met account, ook forumlid']
+}
+
+Enum forum_role {
+  keymaster        [note: 'Beheerder van het hele forum']
+  moderator        [note: 'Stegemann: topics sluiten, spam, verwijderen']
+  participant      [note: 'Forumlid: topics en reacties plaatsen']
+}
+
+Enum record_condition {
+  nieuw
+  tweedehands_mint
+  tweedehands_vg_plus  [note: 'Very Good Plus (Goldmine-schaal)']
+  tweedehands_vg       [note: 'Very Good']
+}
+
+Enum stock_status {
+  instock
+  outofstock
+}
+
+Enum order_status {
+  pending      [note: 'Wacht op betaling (afrekenen niet afgemaakt)']
+  on_hold      [note: 'Bankoverschrijving: wacht op ontvangst geld']
+  processing   [note: 'Betaald, wordt ingepakt']
+  completed    [note: 'Verzonden of afgehaald']
+  cancelled
+  refunded
+  failed
+}
+
+Enum shipping_method {
+  flat_rate    [note: 'Verzenden binnen NL, € 6,95 incl. btw']
+  local_pickup [note: 'Afhalen in de winkel, gratis']
+}
+
+Enum post_status {
+  publish
+  closed       [note: 'Alleen topics: geen nieuwe reacties meer']
+  spam
+  trash
+}
+
+Table users {
+  id bigint [pk, increment]
+  username varchar(60) [not null, unique, note: 'Zelf gekozen; wordt in het forum getoond']
+  display_name varchar(250) [not null, note: 'Standaard gelijk aan username']
+  email varchar(100) [not null, unique, note: 'Nooit zichtbaar voor andere bezoekers']
+  password_hash varchar(255) [not null, note: 'Door WordPress gehasht, nooit leesbaar']
+  role user_role [not null, default: 'customer']
+  forum_role forum_role [not null, default: 'participant']
+  registered_at datetime [not null]
+  last_active_at datetime [note: 'Basis voor verwijderen na 24 maanden inactiviteit']
+
+  Note: 'wp_users + wp_usermeta (rol, last_active, factuuradres van het account)'
+}
+
+Table genres {
+  id bigint [pk, increment]
+  name varchar(200) [not null, unique]
+  slug varchar(200) [not null, unique]
+
+  Note: 'WooCommerce productcategorie (wp_terms, taxonomy product_cat)'
+}
+
+Table records {
+  id bigint [pk, increment]
+  genre_id bigint [not null, ref: > genres.id, note: 'Eén genre per plaat (bedrijfsregel)']
+  sku varchar(20) [not null, unique, note: 'Formaat SV-0001']
+  name varchar(200) [not null, note: '"Artiest – Albumtitel", zodat zoeken op artiest werkt']
+  artist varchar(150) [not null]
+  album_title varchar(150) [not null]
+  release_year smallint
+  label varchar(100)
+  format varchar(30) [not null, default: 'LP 12"']
+  condition record_condition [not null]
+  price decimal(10,2) [not null, note: 'Incl. 21% btw; WooCommerce rekent zelf in decimalen']
+  stock_quantity integer [not null, default: 0]
+  stock_status stock_status [not null, note: 'Automatisch outofstock bij voorraad 0']
+  description text
+  is_published boolean [not null, default: true]
+
+  Note: 'Product (wp_posts post_type=product + wp_postmeta + wc_product_meta_lookup). Artist, jaar, label, formaat en staat zijn productattributen.'
+}
+
+Table orders {
+  id bigint [pk, increment]
+  customer_id bigint [null, ref: > users.id, note: 'NULL = gastbestelling (zonder account)']
+  status order_status [not null, default: 'pending']
+  shipping_method shipping_method [not null]
+  payment_method varchar(30) [not null, default: 'bacs', note: 'Demo: bankoverschrijving; productie: iDEAL via Mollie']
+  shipping_total decimal(10,2) [not null]
+  total decimal(10,2) [not null]
+  customer_note text
+  created_at datetime [not null]
+
+  Note: 'WooCommerce HPOS: wc_orders. Wettelijke bewaarplicht 7 jaar (fiscaal), daarna anonimiseren.'
+}
+
+Table order_addresses {
+  id bigint [pk, increment]
+  order_id bigint [not null, ref: > orders.id]
+  address_type varchar(10) [not null, note: 'billing | shipping']
+  first_name varchar(100) [not null]
+  last_name varchar(100) [not null]
+  street varchar(200) [not null]
+  postcode varchar(10) [not null]
+  city varchar(100) [not null]
+  country char(2) [not null, default: 'NL']
+  email varchar(100) [note: 'Alleen bij billing']
+  phone varchar(20) [note: 'Optioneel']
+
+  indexes {
+    (order_id, address_type) [unique]
+  }
+
+  Note: 'WooCommerce HPOS: wc_order_addresses. Kopie op het moment van bestellen, ook bij gasten.'
+}
+
+Table order_items {
+  id bigint [pk, increment]
+  order_id bigint [not null, ref: > orders.id]
+  record_id bigint [null, ref: > records.id, note: 'NULL als de plaat later is verwijderd']
+  record_name varchar(200) [not null, note: 'Momentopname van de naam bij bestellen']
+  quantity integer [not null, note: 'Minimaal 1, maximaal de voorraad']
+  line_total decimal(10,2) [not null]
+
+  Note: 'wp_woocommerce_order_items + order_itemmeta (+ wc_order_product_lookup)'
+}
+
+Table forums {
+  id bigint [pk, increment]
+  title varchar(200) [not null]
+  description text
+  is_closed boolean [not null, default: false]
+
+  Note: 'bbPress: wp_posts post_type=forum'
+}
+
+Table topics {
+  id bigint [pk, increment]
+  forum_id bigint [not null, ref: > forums.id]
+  author_id bigint [not null, ref: > users.id]
+  title varchar(200) [not null]
+  content text [not null]
+  status post_status [not null, default: 'publish']
+  created_at datetime [not null]
+
+  Note: 'bbPress: wp_posts post_type=topic, post_parent = forum'
+}
+
+Table replies {
+  id bigint [pk, increment]
+  topic_id bigint [not null, ref: > topics.id]
+  author_id bigint [not null, ref: > users.id]
+  content text [not null]
+  status post_status [not null, default: 'publish', note: 'closed komt bij replies niet voor']
+  created_at datetime [not null]
+
+  Note: 'bbPress: wp_posts post_type=reply, post_parent = topic'
+}
