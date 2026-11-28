@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="940" viewBox="0 0 1280 940"><title>Afrekenen</title><rect width="100%" height="100%" fill="#fff"/><g transform="translate(0,40)"><text x="32" y="112" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#222" text-anchor="start">Afrekenen</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1010" viewBox="0 0 1280 1010"><title>Afrekenen</title><rect width="100%" height="100%" fill="#fff"/><g transform="translate(0,40)"><text x="32" y="112" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#222" text-anchor="start">Afrekenen</text>
 <rect x="32" y="128" width="740" height="40" rx="4" fill="#fdeaea" stroke="#c00" stroke-width="1.5"/>
 <text x="48" y="153" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#c00" text-anchor="start">Foutmelding (voorbeeld): &quot;Postcode is een verplicht veld.&quot;</text>
 <text x="32" y="200" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#222" text-anchor="start">Factuurgegevens</text>
@@ -82,7 +82,10 @@
 <text x="32" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Winkel ▾</text>
 <text x="148" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Forum</text>
 <text x="234" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Mijn account</text>
-<text x="1248" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="end">Winkelwagen · 2 producten</text>
-<rect x="0" y="900" width="1280" height="40" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
-<text x="32" y="925" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">Algemene voorwaarden · Privacyverklaring · Forumregels · Contact</text>
-<text x="1248" y="925" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#888" text-anchor="end">© Stegemann Vinyl 2026 · Gebouwd met Storefront &amp; WooCommerce</text></svg>
+<text x="1248" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="end">€ 51,49   2 artikelen</text>
+<rect x="0" y="900" width="1280" height="110" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="32" y="924" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Algemene voorwaarden</text>
+<text x="32" y="942" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Privacyverklaring</text>
+<text x="32" y="960" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Forumregels</text>
+<text x="32" y="978" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Contact</text>
+<text x="32" y="1000" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#888" text-anchor="start">© Stegemann Vinyl 2026 · Privacyverklaring | Gebouwd met WooCommerce.</text></svg>
