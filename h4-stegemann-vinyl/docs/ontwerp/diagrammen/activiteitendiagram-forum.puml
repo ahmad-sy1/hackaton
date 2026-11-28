@@ -1,0 +1,56 @@
+@startuml
+title Activiteitendiagram Stegemann Vinyl – topic plaatsen en modereren (US-02)
+
+|Bezoeker|
+start
+:Forum openen;
+|Website|
+:Forums en topics tonen\n(lezen kan zonder account);
+|Bezoeker|
+:Forum kiezen;
+if (Ingelogd?) then (nee)
+  :Melding "Je moet ingelogd zijn\nom een topic te plaatsen";
+  if (Account?) then (nee)
+    :Registreren met gebruikersnaam,\ne-mail en wachtwoord;
+    note right: ziet link naar\nprivacyverklaring en forumregels
+    |Website|
+    if (Gebruikersnaam en e-mail\nnog vrij?) then (nee)
+      :Foutmelding tonen;
+      stop
+    else (ja)
+      :Account aanmaken\n(rol: klant + forumlid);
+    endif
+  else (ja)
+    |Bezoeker|
+    :Inloggen;
+  endif
+else (ja)
+endif
+
+|Bezoeker|
+repeat
+  :Titel en tekst invullen;
+  :"Verstuur" klikken;
+  |Website|
+  :Titel en tekst controleren;
+  backward :Foutmelding tonen;
+repeat while (Titel en tekst ingevuld?) is (nee)
+->ja;
+:Topic opslaan in het gekozen forum;
+:Topic tonen met weergavenaam\n(e-mail blijft verborgen);
+
+|Medewerker|
+if (Topic in strijd met forumregels?) then (ja)
+  if (Ernst?) then (spam)
+    :Markeren als spam;
+  elseif (discussie loopt uit de hand) then
+    :Topic sluiten;
+  else (grove overtreding)
+    :Topic naar prullenbak;
+  endif
+  |Website|
+  :Topic verbergen of\nreacties blokkeren;
+else (nee)
+endif
+stop
+@enduml

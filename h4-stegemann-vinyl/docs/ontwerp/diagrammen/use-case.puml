@@ -1,0 +1,52 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor Bezoeker
+actor Klant
+actor Forumlid
+
+Klant -|> Bezoeker
+Forumlid -|> Bezoeker
+
+rectangle "Website Stegemann Vinyl" {
+  usecase "Catalogus bekijken\n(per genre, zoeken)" as UC1
+  usecase "Plaat in winkelwagen" as UC2
+  usecase "Afrekenen" as UC3
+  usecase "Verzendmethode kiezen\n(verzenden / afhalen)" as UC4
+  usecase "Akkoord voorwaarden\nen privacy" as UC5
+  usecase "Account aanmaken" as UC6
+  usecase "Inloggen" as UC7
+  usecase "Forum lezen" as UC8
+  usecase "Topic plaatsen" as UC9
+  usecase "Reageren op topic" as UC10
+  usecase "Bestelling verwerken" as UC11
+  usecase "Plaat beheren\n(toevoegen, prijs, voorraad)" as UC12
+  usecase "Topic modereren\n(sluiten, spam, verwijderen)" as UC13
+  usecase "Back-up maken\nen terugzetten" as UC14
+  usecase "Updates uitvoeren" as UC15
+}
+
+actor "Medewerker\n(familie Stegemann)" as Medewerker
+actor Beheerder
+
+Bezoeker --> UC1
+Bezoeker --> UC8
+Bezoeker --> UC6
+Klant --> UC2
+Klant --> UC3
+Forumlid --> UC9
+Forumlid --> UC10
+
+UC3 ..> UC4 : <<include>>
+UC3 ..> UC5 : <<include>>
+UC3 <.. UC6 : <<extend>>\n(optioneel account)
+UC9 ..> UC7 : <<include>>
+UC10 ..> UC7 : <<include>>
+
+Medewerker --> UC11
+Medewerker --> UC12
+Medewerker --> UC13
+Beheerder --> UC14
+Beheerder --> UC15
+@enduml
