@@ -1,0 +1,23 @@
+# Aanvullende diagrammen Stegemann Vinyl
+
+Mermaid-diagrammen (schermnavigatie en statussen). GitHub rendert ze direct.
+De beoordeelde ontwerplagen staan in erd.dbml, use-case.puml, activiteitendiagram-bestellen.puml
+en activiteitendiagram-forum.puml.
+
+## Schermnavigatie
+
+```mermaid
+flowchart LR
+    W["Winkel<br>catalogus per genre"] -->|Plaat openen| P["Productpagina"]
+    Z["Zoekresultaten"] -->|Plaat openen| P
+    W -->|Zoeken| Z
+    P -->|In winkelwagen| C["Winkelwagen"]
+    C -->|Verder winkelen| W
+    C -->|Afrekenen| A["Afrekenen"]
+    A -->|Bestelling plaatsen| B["Bedankpagina"]
+    F["Forumoverzicht"] -->|Forum kiezen| FF["Forum<br>topics + nieuw topic"]
+    FF -->|Topic openen| T["Topic<br>reacties + reageren"]
+    FF -->|Niet ingelogd| M["Mijn account<br>inloggen / registreren"]
+    M -->|Ingelogd| FF
+    W <-->|Hoofdmenu| F
+```
