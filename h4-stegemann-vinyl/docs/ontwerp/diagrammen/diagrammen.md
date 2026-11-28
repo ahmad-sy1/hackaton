@@ -21,3 +21,19 @@ flowchart LR
     M -->|Ingelogd| FF
     W <-->|Hoofdmenu| F
 ```
+
+## Status van een bestelling
+
+```mermaid
+stateDiagram-v2
+    [*] --> InDeWacht: Klant plaatst bestelling (bankoverschrijving)
+    InDeWacht --> InBehandeling: Medewerker ziet betaling binnen
+    InDeWacht --> Geannuleerd: Geen betaling / klant annuleert
+    InBehandeling --> Voltooid: Verzonden of afgehaald
+    Voltooid --> Terugbetaald: Retour (herroepingsrecht)
+    Geannuleerd --> [*]
+    Voltooid --> [*]
+    Terugbetaald --> [*]
+```
+
+Bij Geannuleerd zet WooCommerce de voorraad automatisch terug.
