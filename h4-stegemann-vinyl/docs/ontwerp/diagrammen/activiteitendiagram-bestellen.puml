@@ -1,0 +1,75 @@
+@startuml
+title Activiteitendiagram Stegemann Vinyl – plaat bestellen (US-01)
+
+|Klant|
+start
+:Catalogus openen;
+repeat
+  if (Zoeken of filteren?) then (genre)
+    :Genre kiezen in het menu;
+  else (zoeken)
+    :Artiest of titel intypen;
+  endif
+  |Website|
+  :Overzicht met passende platen tonen;
+  |Klant|
+  :Plaat openen;
+  |Website|
+  :Productpagina tonen\n(artiest, jaar, label, staat, prijs, voorraad);
+  if (Op voorraad?) then (nee)
+    :"Uitverkocht" tonen,\ngeen knop "In winkelwagen";
+  else (ja)
+    |Klant|
+    :Aantal kiezen en\n"In winkelwagen" klikken;
+    |Website|
+    if (Aantal <= voorraad?) then (nee)
+      :Melding: niet genoeg op voorraad;
+    else (ja)
+      :Plaat in winkelwagen zetten;
+    endif
+  endif
+  |Klant|
+repeat while (Verder winkelen?) is (ja)
+->nee;
+
+:Afrekenen;
+repeat
+  :Gegevens invullen\n(naam, adres, e-mail);
+  :Verzenden (€ 6,95) of\nafhalen in de winkel kiezen;
+  if (Account aanmaken?) then (ja)
+    :Gebruikersnaam en wachtwoord kiezen;
+  else (nee, als gast)
+  endif
+  :Akkoord algemene voorwaarden aanvinken;
+  :"Bestelling plaatsen" klikken;
+  |Website|
+  :Verplichte velden en akkoord controleren;
+  backward :Foutmelding per veld tonen;
+repeat while (Alles ingevuld en akkoord?) is (nee)
+->ja;
+
+if (Voorraad nog voldoende?) then (nee)
+  :Melding: plaat is inmiddels uitverkocht;
+  stop
+else (ja)
+  :Bestelling opslaan\n(status: in de wacht);
+  fork
+    :Voorraad verlagen;
+  fork again
+    :Bevestigingsmail met\nbetaalinstructie naar klant;
+  fork again
+    :Melding nieuwe bestelling\nnaar de winkel;
+  end fork
+  :Bedankpagina met\nbestelnummer tonen;
+endif
+
+|Medewerker|
+:Betaling ontvangen?\nStatus op "in behandeling";
+if (Verzenden?) then (ja)
+  :Inpakken en verzenden;
+else (afhalen)
+  :Klaarleggen in de winkel;
+endif
+:Status op "voltooid";
+stop
+@enduml
