@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900"><title>Afrekenen</title><rect width="100%" height="100%" fill="#fff"/><rect x="0" y="0" width="1280" height="64" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="32" y="40" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#222" text-anchor="start">STEGEMANN VINYL</text>
+<rect x="330" y="16" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="342" y="37" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Zoek op artiest of titel…</text>
+<text x="670" y="37" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="start">⌕</text>
+<text x="730" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Winkel ▾</text>
+<text x="838" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Forum</text>
+<text x="916" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Mijn account</text>
+<text x="1064" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Winkelwagen (2)</text>
+<line x1="1064" y1="46" x2="1199" y2="46" stroke="#222" stroke-width="2"/>
+<text x="32" y="112" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#222" text-anchor="start">Afrekenen</text>
+<rect x="32" y="128" width="740" height="40" rx="4" fill="#fdeaea" stroke="#c00" stroke-width="1.5"/>
+<text x="48" y="153" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#c00" text-anchor="start">Foutmelding (voorbeeld): &quot;Postcode is een verplicht veld.&quot;</text>
+<text x="32" y="200" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#222" text-anchor="start">Factuurgegevens</text>
+<text x="32" y="226" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Voornaam *</text>
+<rect x="32" y="232" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.2"/>
+<text x="42" y="253" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#888" text-anchor="start">Jan</text>
+<text x="412" y="226" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Achternaam *</text>
+<rect x="412" y="232" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.2"/>
+<text x="422" y="253" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#888" text-anchor="start">Jansen</text>
+<text x="32" y="290" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Straat en huisnummer *</text>
+<rect x="32" y="296" width="740" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.2"/>
+<text x="42" y="317" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#888" text-anchor="start">Voorbeeldstraat 12</text>
+<text x="32" y="354" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Postcode *</text>
+<rect x="32" y="360" width="220" height="32" rx="4" fill="#fff" stroke="#c00" stroke-width="2"/>
+<text x="32" y="408" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#c00" text-anchor="start">Postcode is een verplicht veld.</text>
+<text x="272" y="354" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Plaats *</text>
+<rect x="272" y="360" width="500" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.2"/>
+<text x="282" y="381" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#888" text-anchor="start">Nijmegen</text>
+<text x="32" y="432" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">E-mailadres *</text>
+<rect x="32" y="438" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.2"/>
+<text x="42" y="459" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#888" text-anchor="start">jan@example.com</text>
+<text x="412" y="432" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Telefoon (optioneel)</text>
+<rect x="412" y="438" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.2"/>
+<rect x="32" y="497" width="16" height="16" rx="2" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="35" y="511" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">✓</text>
+<text x="58" y="510" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Account aanmaken? (optioneel, voor het forum en je bestelgeschiedenis)</text>
+<text x="56" y="534" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Gebruikersnaam (zichtbaar in het forum) *</text>
+<rect x="56" y="540" width="340" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.2"/>
+<text x="66" y="561" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#888" text-anchor="start">vinylfan77</text>
+<text x="416" y="534" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Wachtwoord *</text>
+<rect x="416" y="540" width="356" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.2"/>
+<text x="426" y="561" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#888" text-anchor="start">••••••••••</text>
+<text x="32" y="612" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Opmerking bij je bestelling (optioneel)</text>
+<rect x="32" y="618" width="740" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.2"/>
+<rect x="812" y="128" width="436" height="680" rx="4" fill="#fff" stroke="#ddd" stroke-width="1.5"/>
+<text x="832" y="162" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#222" text-anchor="start">Je bestelling</text>
+<text x="832" y="196" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Pink Floyd – The Dark Side of the Moon × 1</text>
+<text x="1228" y="196" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="end">€ 32,99</text>
+<text x="832" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">The Doors – L.A. Woman × 1</text>
+<text x="1228" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="end">€ 18,50</text>
+<line x1="832" y1="238" x2="1228" y2="238" stroke="#888" stroke-width="1"/>
+<text x="832" y="262" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Subtotaal</text>
+<text x="1228" y="262" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="end">€ 51,49</text>
+<text x="832" y="296" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Verzending</text>
+<circle cx="840" cy="321" r="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="840" cy="321" r="4" fill="#222"/>
+<text x="858" y="326" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Verzenden binnen Nederland: € 6,95</text>
+<circle cx="840" cy="351" r="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="858" y="356" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Afhalen in de winkel: gratis</text>
+<line x1="832" y1="376" x2="1228" y2="376" stroke="#888" stroke-width="1"/>
+<text x="832" y="404" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Totaal (incl. € 10,14 btw)</text>
+<text x="1228" y="404" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="end">€ 58,44</text>
+<text x="832" y="444" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Betaalmethode</text>
+<circle cx="840" cy="469" r="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="840" cy="469" r="4" fill="#222"/>
+<text x="858" y="474" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Bankoverschrijving</text>
+<text x="858" y="496" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">Je ontvangt de betaalgegevens per e-mail.</text>
+<text x="832" y="534" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">Je gegevens gebruiken we alleen om je bestelling</text>
+<text x="832" y="552" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">af te handelen. Lees onze privacyverklaring.</text>
+<rect x="832" y="581" width="16" height="16" rx="2" fill="#fff" stroke="#c00" stroke-width="1.5"/>
+<text x="858" y="594" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Ik heb de algemene voorwaarden gelezen</text>
+<text x="858" y="612" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">en ga akkoord *</text>
+<text x="832" y="636" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#c00" text-anchor="start">Je moet akkoord gaan met de voorwaarden.</text>
+<rect x="832" y="660" width="396" height="36" rx="4" fill="#555" stroke="#222" stroke-width="1.5"/>
+<text x="1030.0" y="683" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Bestelling plaatsen</text>
+<rect x="832" y="712" width="396" height="50" rx="2" fill="#fff8c4" stroke="#c9b400" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="842" y="734" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Afrekenen kan als gast (AC-01.4).</text>
+<text x="842" y="752" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Fouten verschijnen bovenaan én bij het veld.</text>
+<rect x="0" y="860" width="1280" height="40" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="32" y="885" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">Algemene voorwaarden · Privacyverklaring · Forumregels · Contact</text></svg>
