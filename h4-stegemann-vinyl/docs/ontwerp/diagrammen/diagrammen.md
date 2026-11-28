@@ -37,3 +37,15 @@ stateDiagram-v2
 ```
 
 Bij Geannuleerd zet WooCommerce de voorraad automatisch terug.
+
+## Status van een topic
+
+```mermaid
+stateDiagram-v2
+    [*] --> Gepubliceerd: Forumlid plaatst topic
+    Gepubliceerd --> Gesloten: Moderator sluit (geen reacties meer)
+    Gesloten --> Gepubliceerd: Moderator heropent
+    Gepubliceerd --> Spam: Moderator markeert als spam
+    Gepubliceerd --> Prullenbak: Moderator verwijdert
+    Prullenbak --> Gepubliceerd: Terugzetten
+```
