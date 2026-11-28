@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>Forumoverzicht</title><rect width="100%" height="100%" fill="#fff"/><rect x="0" y="0" width="1280" height="64" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="32" y="40" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#222" text-anchor="start">STEGEMANN VINYL</text>
+<rect x="330" y="16" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="342" y="37" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Zoek op artiest of titel…</text>
+<text x="670" y="37" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="start">⌕</text>
+<text x="730" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Winkel ▾</text>
+<text x="838" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Forum</text>
+<line x1="838" y1="46" x2="883" y2="46" stroke="#222" stroke-width="2"/>
+<text x="916" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Mijn account</text>
+<text x="1064" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Winkelwagen (0)</text>
+<text x="32" y="120" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#222" text-anchor="start">Forum</text>
+<text x="32" y="150" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#888" text-anchor="start">Praat mee over muziek, nieuwe aanwinsten en apparatuur. Lezen kan zonder account.</text>
+<rect x="32" y="172" width="1216" height="40" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="48" y="197" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222" text-anchor="start">Forum</text>
+<text x="760" y="197" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222" text-anchor="start">Topics</text>
+<text x="860" y="197" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222" text-anchor="start">Berichten</text>
+<text x="980" y="197" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222" text-anchor="start">Laatste bericht</text>
+<rect x="32" y="212" width="1216" height="82" rx="0" fill="#fff" stroke="#ddd" stroke-width="1.5"/>
+<text x="48" y="246" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Nieuwe aanwinsten</text>
+<text x="48" y="270" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Wat er deze week binnen is in de winkel.</text>
+<text x="760" y="258" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">8</text>
+<text x="860" y="258" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">21</text>
+<text x="980" y="258" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">2 uur geleden door Stegemann jr.</text>
+<rect x="32" y="294" width="1216" height="82" rx="0" fill="#fff" stroke="#ddd" stroke-width="1.5"/>
+<text x="48" y="328" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Muziek bespreken</text>
+<text x="48" y="352" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Favoriete albums, tips en discussie.</text>
+<text x="760" y="340" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">34</text>
+<text x="860" y="340" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">187</text>
+<text x="980" y="340" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">15 min. geleden door groovegrietje</text>
+<rect x="32" y="376" width="1216" height="82" rx="0" fill="#fff" stroke="#ddd" stroke-width="1.5"/>
+<text x="48" y="410" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Draaitafels en apparatuur</text>
+<text x="48" y="434" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Platenspelers, naalden, versterkers en onderhoud.</text>
+<text x="760" y="422" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">12</text>
+<text x="860" y="422" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">64</text>
+<text x="980" y="422" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">gisteren door jazzjeroen</text>
+<text x="32" y="500" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#222" text-anchor="start">Recente topics</text>
+<text x="32" y="536" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">› Welke persing van Kind of Blue is de beste?  · Muziek bespreken · 12 reacties</text>
+<text x="32" y="566" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">› Binnen: 40 tweedehands soulplaten  · Nieuwe aanwinsten · 3 reacties</text>
+<text x="32" y="596" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">› Naald vervangen bij een Technics SL-1200  · Draaitafels en apparatuur · 7 reacties</text>
+<rect x="860" y="640" width="390" height="50" rx="2" fill="#fff8c4" stroke="#c9b400" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="870" y="662" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Weergavenaam staat bij elk bericht;</text>
+<text x="870" y="680" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">e-mailadressen zijn nooit zichtbaar (AC-02.4).</text>
+<rect x="0" y="760" width="1280" height="40" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="32" y="785" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">Algemene voorwaarden · Privacyverklaring · Forumregels · Contact</text></svg>
