@@ -132,7 +132,7 @@ Als muziekliefhebber wil ik online een plaat uit de collectie van Stegemann zoek
 
 - AC-01.1 De bezoeker kan de catalogus filteren op genre (via het menu Winkel) en zoeken op artiest of albumtitel. Bij een zoekopdracht zonder resultaat ziet hij een melding dat er niets is gevonden.
 - AC-01.2 De productpagina toont artiest, albumtitel, jaar, label, formaat, staat, genre, prijs (incl. btw) en het aantal op voorraad.
-- AC-01.3 Een plaat met voorraad 0 toont "Uitverkocht" en heeft geen knop "In winkelwagen". De klant kan niet meer exemplaren in de winkelwagen leggen dan er op voorraad zijn.
+- AC-01.3 Een plaat met voorraad 0 heeft in de catalogus geen knop "In winkelwagen" (alleen "Lees meer"). Op de productpagina staat dat de plaat niet op voorraad is, zonder aantal-veld en zonder knop. De klant kan niet meer exemplaren in de winkelwagen leggen dan er op voorraad zijn.
 - AC-01.4 Afrekenen kan als gast. Voornaam, achternaam, straat en huisnummer, postcode, plaats en e-mailadres zijn verplicht. Zonder vinkje bij de algemene voorwaarden wordt de bestelling niet geplaatst en ziet de klant een melding.
 - AC-01.5 De klant kiest tussen "Verzenden binnen Nederland" (€ 6,95) en "Afhalen in de winkel" (gratis). Het totaalbedrag past zich direct aan.
 - AC-01.6 Na het plaatsen ziet de klant een bedankpagina met bestelnummer en betaalinstructie. Hij ontvangt een bevestigingsmail, de winkel ontvangt een melding, de voorraad gaat omlaag en de bestelling staat in het beheer met status "In de wacht".
@@ -181,6 +181,7 @@ Het ERD is een **logisch model**. Ik bouw geen eigen tabellen: WordPress, WooCom
 - `records` zijn de platen. De productnaam is altijd "Artiest – Albumtitel", omdat WooCommerce alleen in de naam en beschrijving zoekt. Zo werkt zoeken op artiest zonder extra plug-in. Eén plaat hoort bij één genre (bedrijfsregel), ook al staat WooCommerce meer categorieën toe.
 - `orders` kan zonder account (`customer_id` NULL = gast). `order_addresses` en `order_items` zijn een kopie op het moment van bestellen: als een klant later verhuist of een plaat wordt verwijderd, klopt de bestelling nog steeds. Dat is ook nodig voor de fiscale bewaarplicht.
 - `forums`, `topics` en `replies` zijn een boomstructuur: een reactie hoort bij een topic, een topic bij een forum.
+- WooCommerce legt bij een bestelling het IP-adres en de browser van de koper vast (`customer_ip_address`, `customer_user_agent`) en bbPress het IP-adres van elke schrijver (`author_ip`). Dat doen de pakketten standaard. Het zijn persoonsgegevens, dus ze staan in het ERD en in de onderbouwing.
 
 ## Programmalogica
 
@@ -235,7 +236,7 @@ _Waarom gekozen voor X en niet voor Y (ethiek/privacy/security)_
 
 **Haalbaarheid: inrichting als code.** In plaats van alles met de hand aan te klikken, richt `scripts/setup.sh` de site in met WP-CLI. Dat kost iets meer tijd vooraf, maar het resultaat is herhaalbaar (testen vanaf een schone start), controleerbaar in git en bij een fout snel opnieuw op te bouwen.
 
-**Haalbaarheid: afbakening.** Deze hackathon bouwt US-01 (bestellen) en US-02 (forum). Buiten scope: iDEAL-betalingen (vraagt een contract met een betaalprovider, de demo gebruikt bankoverschrijving), verzenden naar het buitenland, kortingscodes, productfoto's (de familie voegt die zelf toe) en een koppeling met de kassa in de winkel. Die laatste is wel een logische vervolgstap: nu moet de familie de voorraad bijwerken als ze een plaat in de winkel verkopen.
+**Haalbaarheid: afbakening.** Deze hackathon bouwt US-01 (bestellen) en US-02 (forum). Functies die WooCommerce en bbPress standaard aanzetten maar die niet in dit ontwerp staan, zet ik uit: productreviews (de ontmoetingsplek is het forum), favorieten, topictags en zoeken in het forum. Elke extra functie is iets om uit te leggen, te testen en bij te houden. Ook buiten scope: iDEAL-betalingen (vraagt een contract met een betaalprovider, de demo gebruikt bankoverschrijving), verzenden naar het buitenland, kortingscodes, productfoto's (de familie voegt die zelf toe) en een koppeling met de kassa in de winkel. Die laatste is wel een logische vervolgstap: nu moet de familie de voorraad bijwerken als ze een plaat in de winkel verkopen.
 
 **Security: rollen en minimale rechten.** De beheerder (ik, of later de hoster) is Administrator. De familie Stegemann is Shop manager in WooCommerce en Moderator in bbPress: ze beheren producten, bestellingen en het forum, maar kunnen geen plug-ins installeren of instellingen breken. Klanten zijn Klant en Forumlid. Zo kan een gestolen wachtwoord van een medewerker niet de hele site overnemen.
 
@@ -246,6 +247,10 @@ _Waarom gekozen voor X en niet voor Y (ethiek/privacy/security)_
 **Security: voorraad op de server gecontroleerd.** Een klant kan in de browser het aantal aanpassen, maar WooCommerce controleert de voorraad op de server, ook nog een keer bij het plaatsen van de bestelling. Zo kan er niet meer verkocht worden dan er is.
 
 **Privacy: dataminimalisatie.** Afrekenen kan als gast; een account is optioneel. Telefoon is optioneel. Er zijn geen trackingcookies of statistiekdiensten: alleen de functionele cookies van WooCommerce (winkelwagen, inloggen). Daardoor is er volgens de AVG en de Telecommunicatiewet geen cookiebanner nodig. Het delen van gebruiksgegevens met WooCommerce (tracking) staat uit.
+
+**Privacy: alleen de velden die nodig zijn.** WooCommerce vraagt standaard ook een bedrijfsnaam en een tweede adresregel. Die heb ik uitgezet: een platenzaak verkoopt aan consumenten en "straat en huisnummer" is genoeg. Het land staat vast op Nederland, omdat de winkel alleen binnen Nederland verkoopt.
+
+**Privacy: IP-adressen.** WooCommerce slaat bij een bestelling het IP-adres en de browser van de koper op, om fraude te kunnen herkennen. bbPress slaat het IP-adres van elke schrijver op, zodat een moderator spam en misbruik kan herkennen en blokkeren. Alleen moderatoren en de beheerder zien deze IP-adressen. Ik laat dit aan, omdat het een gerechtvaardigd belang is (veiligheid van winkel en forum), en noem het in de privacyverklaring. De IP-adressen worden samen met de bestelling of het bericht bewaard en verdwijnen bij anonimiseren of verwijderen. Limit Login Attempts Reloaded bewaart daarnaast tijdelijk de IP-adressen van mislukte inlogpogingen, alleen zolang de blokkade duurt.
 
 **Privacy: bewaartermijnen.** Ik heb de privacyinstellingen van WooCommerce ingesteld:
 

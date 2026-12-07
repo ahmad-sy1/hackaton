@@ -103,6 +103,8 @@ Table orders {
   shipping_total decimal(10,2) [not null]
   total decimal(10,2) [not null]
   customer_note text
+  customer_ip_address varchar(45) [note: 'Door WooCommerce vastgelegd, tegen fraude; persoonsgegeven']
+  customer_user_agent varchar(255) [note: 'Browser van de koper, door WooCommerce vastgelegd']
   created_at datetime [not null]
 
   Note: 'WooCommerce HPOS: wc_orders. Wettelijke bewaarplicht 7 jaar (fiscaal), daarna anonimiseren.'
@@ -155,6 +157,7 @@ Table topics {
   title varchar(200) [not null]
   content text [not null]
   status post_status [not null, default: 'publish']
+  author_ip varchar(45) [not null, note: 'Door bbPress vastgelegd tegen spam; alleen zichtbaar voor moderatoren']
   created_at datetime [not null]
 
   Note: 'bbPress: wp_posts post_type=topic, post_parent = forum'
@@ -166,6 +169,7 @@ Table replies {
   author_id bigint [not null, ref: > users.id]
   content text [not null]
   status post_status [not null, default: 'publish', note: 'closed komt bij replies niet voor']
+  author_ip varchar(45) [not null, note: 'Door bbPress vastgelegd tegen spam; alleen zichtbaar voor moderatoren']
   created_at datetime [not null]
 
   Note: 'bbPress: wp_posts post_type=reply, post_parent = topic'

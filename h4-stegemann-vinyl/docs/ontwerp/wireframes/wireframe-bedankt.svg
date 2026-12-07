@@ -1,16 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>Bedankpagina</title><rect width="100%" height="100%" fill="#fff"/><rect x="0" y="0" width="1280" height="64" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
-<text x="32" y="40" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#222" text-anchor="start">STEGEMANN VINYL</text>
-<rect x="330" y="16" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
-<text x="342" y="37" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Zoek op artiest of titel…</text>
-<text x="670" y="37" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="start">⌕</text>
-<text x="730" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Winkel ▾</text>
-<line x1="730" y1="46" x2="802" y2="46" stroke="#222" stroke-width="2"/>
-<text x="838" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Forum</text>
-<text x="916" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Mijn account</text>
-<text x="1064" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Winkelwagen (0)</text>
-<line x1="1064" y1="46" x2="1199" y2="46" stroke="#222" stroke-width="2"/>
-<text x="32" y="120" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#222" text-anchor="start">Bestelling ontvangen</text>
-<text x="32" y="156" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Bedankt! Je bestelling is ontvangen. Je krijgt een bevestiging per e-mail.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="990" viewBox="0 0 1280 990"><title>Bedankpagina</title><rect width="100%" height="100%" fill="#fff"/><g transform="translate(0,40)"><text x="32" y="120" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#222" text-anchor="start">Bestelling ontvangen</text>
+<text x="32" y="156" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Bedankt. Je bestelling is ontvangen.</text>
 <text x="32" y="200" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#888" text-anchor="start">BESTELNUMMER</text>
 <text x="32" y="224" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">1042</text>
 <text x="272" y="200" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#888" text-anchor="start">DATUM</text>
@@ -25,10 +14,11 @@
 <text x="992" y="200" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#888" text-anchor="start">BETAALMETHODE</text>
 <text x="992" y="224" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Bankoverschrijving</text>
 <line x1="976" y1="186" x2="976" y2="232" stroke="#ddd" stroke-width="1"/>
-<rect x="32" y="256" width="1216" height="120" rx="4" fill="#f6f6f6" stroke="#ddd" stroke-width="1.5"/>
-<text x="52" y="288" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Onze bankgegevens</text>
-<text x="52" y="316" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Gebruik je bestelnummer als omschrijving. We verzenden je bestelling (of leggen hem klaar)</text>
-<text x="52" y="338" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">zodra het geld binnen is. Rekeningnaam: Stegemann Vinyl · IBAN: (demo)</text>
+<text x="32" y="274" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Maak het totaalbedrag over en vermeld je bestelnummer als omschrijving.</text>
+<rect x="32" y="290" width="1216" height="92" rx="4" fill="#f6f6f6" stroke="#ddd" stroke-width="1.5"/>
+<text x="52" y="320" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Onze bankgegevens</text>
+<text x="52" y="346" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Stegemann Vinyl (demo):</text>
+<text x="52" y="368" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">IBAN: NL00 DEMO 0000 0000 00</text>
 <text x="32" y="420" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#222" text-anchor="start">Besteldetails</text>
 <line x1="32" y1="468" x2="1248" y2="468" stroke="#ddd" stroke-width="1"/>
 <text x="32" y="456" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Product</text>
@@ -40,14 +30,38 @@
 <text x="32" y="524" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">The Doors – L.A. Woman × 1</text>
 <text x="1248" y="524" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="end">€ 18,50</text>
 <line x1="32" y1="570" x2="1248" y2="570" stroke="#ddd" stroke-width="1"/>
-<text x="32" y="558" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Verzending: Verzenden binnen Nederland</text>
-<text x="1248" y="558" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="end">€ 6,95</text>
+<text x="32" y="558" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Subtotaal:</text>
+<text x="1248" y="558" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="end">€ 51,49</text>
 <line x1="32" y1="604" x2="1248" y2="604" stroke="#ddd" stroke-width="1"/>
-<text x="32" y="592" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Totaal</text>
-<text x="1248" y="592" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="end">€ 58,44</text>
-<rect x="840" y="600" width="410" height="68" rx="2" fill="#fff8c4" stroke="#c9b400" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="850" y="622" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Tegelijk: voorraad -1, bevestigingsmail naar de klant</text>
-<text x="850" y="640" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">en een melding naar de winkel (AC-01.5).</text>
-<text x="850" y="658" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Status in beheer: &quot;In de wacht&quot;.</text>
-<rect x="0" y="760" width="1280" height="40" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
-<text x="32" y="785" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">Algemene voorwaarden · Privacyverklaring · Forumregels · Contact</text></svg>
+<text x="32" y="592" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Verzending:</text>
+<text x="1248" y="592" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="end">€ 6,95 via Verzenden binnen Nederland</text>
+<line x1="32" y1="638" x2="1248" y2="638" stroke="#ddd" stroke-width="1"/>
+<text x="32" y="626" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Betaalmethode:</text>
+<text x="1248" y="626" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="end">Bankoverschrijving</text>
+<line x1="32" y1="672" x2="1248" y2="672" stroke="#ddd" stroke-width="1"/>
+<text x="32" y="660" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Totaal:</text>
+<text x="1248" y="660" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="end">€ 58,44 (incl. € 10,14 Btw)</text>
+<text x="32" y="720" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#222" text-anchor="start">Factuuradres</text>
+<text x="32" y="746" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Jan Jansen · Voorbeeldstraat 12 · 1234 AB Nijmegen · jan@example.com</text>
+<rect x="840" y="700" width="410" height="68" rx="2" fill="#fff8c4" stroke="#c9b400" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="850" y="722" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Tegelijk: voorraad -1, bevestigingsmail naar de klant</text>
+<text x="850" y="740" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">en een melding naar de winkel (AC-01.6).</text>
+<text x="850" y="758" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Status in beheer: &quot;In de wacht&quot;.</text></g>
+<rect x="0" y="0" width="1280" height="104" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="32" y="40" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#222" text-anchor="start">STEGEMANN VINYL</text>
+<text x="32" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#888" text-anchor="start">Platenzaak sinds jaar en dag</text>
+<rect x="888" y="18" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="900" y="39" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Zoek producten…</text>
+<text x="1228" y="39" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="start">⌕</text>
+<line x1="0" y1="66" x2="1280" y2="66" stroke="#ddd" stroke-width="1"/>
+<text x="32" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Winkel ▾</text>
+<line x1="32" y1="98" x2="104" y2="98" stroke="#222" stroke-width="2"/>
+<text x="148" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Forum</text>
+<text x="234" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Mijn account</text>
+<text x="1248" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="end">€ 0,00   0 artikelen</text>
+<rect x="0" y="880" width="1280" height="110" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="32" y="904" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Algemene voorwaarden</text>
+<text x="32" y="922" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Privacyverklaring</text>
+<text x="32" y="940" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Forumregels</text>
+<text x="32" y="958" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Contact</text>
+<text x="32" y="980" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#888" text-anchor="start">© Stegemann Vinyl 2026 · Privacyverklaring | Gebouwd met WooCommerce.</text></svg>

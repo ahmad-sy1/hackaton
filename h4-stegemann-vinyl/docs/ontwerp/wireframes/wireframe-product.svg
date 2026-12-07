@@ -1,15 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860"><title>Productpagina</title><rect width="100%" height="100%" fill="#fff"/><rect x="0" y="0" width="1280" height="64" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
-<text x="32" y="40" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#222" text-anchor="start">STEGEMANN VINYL</text>
-<rect x="330" y="16" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
-<text x="342" y="37" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Zoek op artiest of titel…</text>
-<text x="670" y="37" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="start">⌕</text>
-<text x="730" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Winkel ▾</text>
-<line x1="730" y1="46" x2="802" y2="46" stroke="#222" stroke-width="2"/>
-<text x="838" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Forum</text>
-<text x="916" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Mijn account</text>
-<text x="1064" y="38" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Winkelwagen (1)</text>
-<line x1="1064" y1="46" x2="1199" y2="46" stroke="#222" stroke-width="2"/>
-<text x="32" y="96" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">Home › Winkel › Rock › Pink Floyd – The Dark Side of the Moon</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="970" viewBox="0 0 1280 970"><title>Productpagina</title><rect width="100%" height="100%" fill="#fff"/><g transform="translate(0,40)"><text x="32" y="96" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">Home › Winkel › Rock › Pink Floyd – The Dark Side of the Moon</text>
 <rect x="32" y="120" width="420" height="420" rx="2" fill="#f4f4f4" stroke="#888" stroke-width="1.5"/>
 <line x1="32" y1="120" x2="452" y2="540" stroke="#888" stroke-width="1"/>
 <line x1="452" y1="120" x2="32" y2="540" stroke="#888" stroke-width="1"/>
@@ -45,12 +34,29 @@
 <line x1="32" y1="806" x2="760" y2="806" stroke="#ddd" stroke-width="1"/>
 <text x="32" y="796" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Staat</text>
 <text x="232" y="796" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Nieuw</text>
-<rect x="820" y="400" width="430" height="68" rx="2" fill="#fff8c4" stroke="#c9b400" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="830" y="422" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Uitverkocht: tekst &quot;Uitverkocht&quot; in plaats van</text>
+<rect x="820" y="400" width="430" height="86" rx="2" fill="#fff8c4" stroke="#c9b400" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="830" y="422" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Uitverkocht: voorraadtekst &quot;niet op voorraad&quot; in plaats van</text>
 <text x="830" y="440" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">&quot;3 op voorraad&quot;; geen aantal-veld en geen knop (AC-01.3).</text>
 <text x="830" y="458" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Meer kiezen dan de voorraad geeft een melding.</text>
+<text x="830" y="476" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Geen tabblad Beoordelingen: reviews staan uit.</text>
 <rect x="820" y="646" width="430" height="50" rx="2" fill="#fff8c4" stroke="#c9b400" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text x="830" y="668" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">Tab &quot;Aanvullende informatie&quot; = de productattributen</text>
-<text x="830" y="686" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">uit het ERD (artiest, album, jaar, label, formaat, staat).</text>
-<rect x="0" y="820" width="1280" height="40" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
-<text x="32" y="845" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#888" text-anchor="start">Algemene voorwaarden · Privacyverklaring · Forumregels · Contact</text></svg>
+<text x="830" y="686" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5a4d00" text-anchor="start">uit het ERD (artiest, album, jaar, label, formaat, staat).</text></g>
+<rect x="0" y="0" width="1280" height="104" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="32" y="40" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#222" text-anchor="start">STEGEMANN VINYL</text>
+<text x="32" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#888" text-anchor="start">Platenzaak sinds jaar en dag</text>
+<rect x="888" y="18" width="360" height="32" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="900" y="39" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#888" text-anchor="start">Zoek producten…</text>
+<text x="1228" y="39" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="normal" fill="#888" text-anchor="start">⌕</text>
+<line x1="0" y1="66" x2="1280" y2="66" stroke="#ddd" stroke-width="1"/>
+<text x="32" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Winkel ▾</text>
+<line x1="32" y1="98" x2="104" y2="98" stroke="#222" stroke-width="2"/>
+<text x="148" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Forum</text>
+<text x="234" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#222" text-anchor="start">Mijn account</text>
+<text x="1248" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#222" text-anchor="end">€ 32,99   1 artikel</text>
+<rect x="0" y="860" width="1280" height="110" rx="0" fill="#f2f2f2" stroke="#ddd" stroke-width="1.5"/>
+<text x="32" y="884" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Algemene voorwaarden</text>
+<text x="32" y="902" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Privacyverklaring</text>
+<text x="32" y="920" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Forumregels</text>
+<text x="32" y="938" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Contact</text>
+<text x="32" y="960" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#888" text-anchor="start">© Stegemann Vinyl 2026 · Privacyverklaring | Gebouwd met WooCommerce.</text></svg>
