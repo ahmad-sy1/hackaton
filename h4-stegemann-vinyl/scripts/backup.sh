@@ -14,7 +14,9 @@ say "Database exporteren"
 wp db export "/backups/${STAMP}/database.sql"
 
 say "wp-content inpakken"
-cli tar -czf "/backups/${STAMP}/wp-content.tar.gz" -C /var/www/html wp-content
+# mu-plugins is a read-only bind mount from git, so it is not part of the backup:
+# including it makes restore.sh fail on an unwritable path.
+cli tar --exclude=wp-content/mu-plugins -czf "/backups/${STAMP}/wp-content.tar.gz" -C /var/www/html wp-content
 
 say "Klaar"
 du -sh "${DEST}"
