@@ -41,6 +41,9 @@ wp language core install nl_NL --activate
 wp option update blogdescription "Platenzaak sinds jaar en dag"
 wp option update timezone_string "Europe/Amsterdam"
 wp option update start_of_week 1
+# Dutch date notation (the English default survives `wp core install`).
+wp option update date_format "j F Y"
+wp option update time_format "H:i"
 wp rewrite structure '/%postname%/'
 
 say "3/4 Thema en plug-ins"
