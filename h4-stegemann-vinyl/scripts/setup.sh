@@ -62,6 +62,18 @@ wp plugin delete akismet hello || true
 wp plugin auto-updates enable --all
 wp theme auto-updates enable --all
 
+# Store orders in the WooCommerce order tables (HPOS), as documented in the ERD.
+# WooCommerce leaves this to a deferred job otherwise, so one fresh install ends up
+# on HPOS and the next on the old wp_posts storage. The fallback creates and syncs
+# the tables first for the case where WooCommerce does not see a brand new shop.
+# The --for-new-shop route is tried quietly: WooCommerce often does not consider a
+# just-installed shop "new", and its refusal is not an error we need to show.
+if ! wp wc hpos enable --for-new-shop >/dev/null 2>&1; then
+  wp wc hpos sync
+  wp wc hpos enable
+fi
+wp wc hpos status
+
 say "4/4 Inrichten (winkel, pagina's, catalogus, forum, menu's, back-ups)"
 for step in store pages catalog community navigation maintenance; do
   echo "-- ${step}.php"
